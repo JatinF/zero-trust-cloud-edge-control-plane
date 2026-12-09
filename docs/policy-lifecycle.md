@@ -17,19 +17,7 @@ Lab clock start: `2026-11-11T18:00:00Z`. People: `SYN-USER-ADA` publishes, `SYN-
 
 After a partition, the edge subscribes again and activates the latest eligible snapshot. It does not replay every intermediate revision.
 
-```mermaid
-flowchart TD
-  adminActor[Security administrator] --> validateStep[Validate rules]
-  validateStep --> signStep[Sign policy bundle]
-  signStep --> commitStep[Commit revision and outbox]
-  commitStep --> distributeStep[Notify over authenticated gRPC]
-  distributeStep --> verifyStep[Verify signature tenant revision window format]
-  verifyStep --> decisionGate{Valid and permitted}
-  decisionGate -->|yes| activateStep[Activate atomically]
-  decisionGate -->|no| rejectStep[Reject and keep the safe state]
-  activateStep --> endpointStep[Sync applicable revision to endpoints]
-  endpointStep --> ackStep[Report acknowledgments and audit]
-```
+![Policy lifecycle at one edge: validate, sign, commit, notify, verify, then activate or reject, plus offline behavior during a partition.](diagrams/sketch-policy-lifecycle.svg)
 
 ## Offline behavior
 

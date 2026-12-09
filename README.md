@@ -56,19 +56,9 @@ go run ./cmd/control-plane bench
 
 ## What the lab does
 
-```mermaid
-flowchart TD
-  adminActor[Security administrator] --> validateStep[Validate rules]
-  validateStep --> signStep[Sign policy bundle]
-  signStep --> commitStep[Commit revision and outbox]
-  commitStep --> distributeStep[Notify over authenticated gRPC]
-  distributeStep --> verifyStep[Verify signature tenant revision window format]
-  verifyStep --> decisionGate{Valid and permitted}
-  decisionGate -->|yes| activateStep[Activate atomically]
-  decisionGate -->|no| rejectStep[Reject and keep the safe state]
-  activateStep --> endpointStep[Sync applicable revision to endpoints]
-  endpointStep --> ackStep[Report acknowledgments and audit]
-```
+![Zero-trust control plane: administrator, policy manager, signed bundle and policy sync in the cloud; three edge backends; endpoints, access broker and audit; and the production services stood in for in-process.](docs/diagrams/sketch-architecture.svg)
+
+![Policy lifecycle at one edge: validate, sign, commit, notify, verify, then activate or reject, plus offline behavior during a partition.](docs/diagrams/sketch-policy-lifecycle.svg)
 
 - Revisions are immutable and strictly increasing. A rollback is a new higher signed revision. A lower revision is rejected.
 - The edge swaps in a snapshot only after the signature, tenant, revision, window, and Rego checks succeed.

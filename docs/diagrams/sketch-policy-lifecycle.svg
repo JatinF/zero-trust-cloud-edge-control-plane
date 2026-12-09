@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="720" viewBox="0 0 1400 720" font-family="'Segoe Print', 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" role="img" aria-label="Policy lifecycle at one edge">
+<title>Policy lifecycle at one edge</title>
+<rect x="0" y="0" width="1400" height="720" rx="14" fill="#fffdf8"/>
+<polygon points="57.3,116.6 349.6,116.3 349.1,179.5 56.2,180.0" fill="#d6e6fb"/>
+<path d="M56.9,117.1 Q203.7,115.7 350.6,118.7 M57.2,118.3 Q204.5,117.6 351.7,118.2 M349.8,113.6 Q349.3,146.5 348.2,179.3 M349.7,113.4 Q349.6,146.9 349.2,180.5 M350.2,179.4 Q204.2,180.7 58.1,179.8 M351.4,179.9 Q204.3,179.1 57.3,180.6 M58.1,181.8 Q59.0,148.5 58.5,115.2 M57.2,180.8 Q57.8,147.9 58.6,114.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="203.5" y="149.0" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Validate rules</text>
+<polygon points="387.2,118.7 681.1,118.3 681.5,179.3 389.8,180.4" fill="#d6e6fb"/>
+<path d="M387.4,119.0 Q534.6,116.0 681.8,118.4 M387.1,118.3 Q535.0,117.2 682.9,118.7 M678.9,116.4 Q679.8,149.1 679.3,181.8 M680.6,115.6 Q679.4,149.0 679.4,182.4 M680.4,180.8 Q534.2,182.2 387.9,180.8 M680.1,179.7 Q534.1,182.4 388.0,181.0 M388.4,180.7 Q388.0,148.6 389.2,116.6 M388.8,180.4 Q389.3,149.2 389.1,118.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="534.5" y="149.0" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Sign bundle</text>
+<polygon points="720.1,118.5 1011.7,116.2 1012.6,181.1 721.5,181.2" fill="#d6e6fb"/>
+<path d="M717.6,118.3 Q864.6,115.9 1011.6,117.0 M717.7,117.6 Q864.6,115.2 1011.6,116.9 M1010.0,118.4 Q1011.0,149.5 1011.3,180.7 M1010.7,117.3 Q1009.7,149.8 1010.2,182.2 M1012.0,179.1 Q864.8,177.3 717.7,179.5 M1012.1,179.0 Q865.6,181.6 719.1,180.1 M720.1,183.2 Q720.1,150.8 720.8,118.3 M719.7,181.4 Q720.6,149.7 720.6,118.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="865.5" y="140.0" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Commit revision</text>
+<text x="865.5" y="158.0" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">+ outbox</text>
+<polygon points="1050.3,116.9 1343.2,119.9 1343.4,181.2 1052.3,181.0" fill="#d6e6fb"/>
+<path d="M1049.8,117.0 Q1196.4,115.8 1343.0,117.5 M1050.5,119.0 Q1197.2,121.9 1344.0,119.0 M1341.4,113.6 Q1341.2,147.2 1341.3,180.8 M1342.9,114.9 Q1341.9,148.4 1342.0,181.8 M1343.2,180.6 Q1196.1,182.2 1048.9,180.0 M1343.0,179.6 Q1196.0,181.0 1049.0,181.0 M1051.5,180.9 Q1051.5,147.2 1050.2,113.4 M1051.7,180.8 Q1052.0,148.0 1051.7,115.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="1196.5" y="149.0" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Notify over gRPC</text>
+<polygon points="553.9,214.2 844.0,212.1 847.4,293.2 554.6,294.4" fill="#fdf0c4"/>
+<path d="M553.5,213.4 Q701.0,211.9 848.4,213.5 M553.0,213.5 Q700.9,215.8 848.8,213.2 M845.7,213.5 Q845.5,254.4 845.3,295.4 M845.6,212.6 Q845.6,253.5 844.4,294.3 M844.8,292.6 Q698.3,293.7 551.8,292.8 M845.6,292.8 Q698.7,291.9 551.9,291.8 M555.1,293.7 Q555.7,253.6 554.6,213.5 M554.4,293.9 Q554.8,253.4 554.5,212.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="700.0" y="235.0" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Verify</text>
+<text x="700.0" y="257.6" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">signature · tenant · revision</text>
+<text x="700.0" y="273.0" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">window · format</text>
+<path d="M355.9,149.0 Q369.0,149.4 382.0,149.6 M356.5,149.6 Q369.1,149.5 381.7,149.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M370.6,154.3 Q376.1,151.6 381.7,148.9 M370.1,154.3 Q376.1,151.8 382.1,149.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M370.0,143.5 Q376.0,146.2 382.1,148.7 M370.7,143.1 Q376.6,146.0 382.4,148.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M687.6,149.4 Q700.1,149.2 712.6,148.9 M686.8,148.6 Q699.8,148.8 712.8,149.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M701.3,154.6 Q707.0,151.7 712.6,148.9 M701.3,154.3 Q707.4,151.8 713.4,149.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M700.9,143.1 Q706.8,146.2 712.6,149.2 M701.0,143.3 Q707.2,146.3 713.4,149.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1017.5,149.6 Q1030.8,149.3 1044.1,149.3 M1017.4,149.2 Q1030.7,149.0 1043.9,148.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1032.4,154.9 Q1038.0,152.1 1043.6,149.3 M1032.6,154.6 Q1038.3,151.9 1043.9,149.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1032.1,143.0 Q1038.1,145.9 1044.0,148.8 M1032.0,142.9 Q1037.9,145.9 1043.7,148.8" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1044.3,180.8 Q948.5,201.2 852.5,220.9 M1043.4,180.7 Q947.6,201.0 851.9,221.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M862.5,213.3 Q857.7,217.1 852.9,220.9 M862.7,213.3 Q857.8,217.3 852.8,221.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M865.3,224.8 Q858.8,223.2 852.4,221.6 M865.2,224.3 Q858.8,222.6 852.4,220.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<polygon points="348.3,381.6 679.0,379.3 678.3,465.8 351.5,465.1" fill="#fbd5d5"/>
+<path d="M348.4,380.6 Q514.3,379.1 680.2,380.5 M349.9,381.7 Q515.5,383.7 681.1,380.1 M678.9,379.1 Q680.0,422.5 679.9,465.8 M680.0,378.3 Q680.0,421.6 679.5,464.9 M679.7,463.8 Q514.9,462.6 350.1,464.5 M680.5,464.9 Q515.6,465.6 350.7,464.2 M350.5,468.7 Q350.6,424.7 349.0,380.8 M350.3,468.9 Q350.5,424.1 350.7,379.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="515.0" y="402.9" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Reject</text>
+<text x="515.0" y="427.4" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">signature_invalid</text>
+<text x="515.0" y="444.1" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">revision_replayed · digest_mismatch</text>
+<polygon points="720.0,382.0 1051.2,381.9 1050.3,466.0 720.7,465.2" fill="#d5f0da"/>
+<path d="M718.3,380.3 Q883.8,381.2 1049.3,381.4 M719.4,380.9 Q884.9,377.8 1050.5,380.6 M1050.0,377.5 Q1049.7,422.0 1050.4,466.4 M1049.5,376.5 Q1050.1,422.2 1049.5,467.9 M1052.9,464.1 Q884.5,462.9 716.1,464.8 M1053.2,464.7 Q884.2,465.6 715.2,463.6 M720.1,466.3 Q720.0,422.6 719.0,378.9 M720.4,467.8 Q719.9,423.6 719.5,379.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="885.0" y="411.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Activate atomically</text>
+<text x="885.0" y="435.8" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">revision 2</text>
+<polygon points="164.9,550.9 496.6,551.2 496.9,637.9 163.1,636.0" fill="#ececec"/>
+<path d="M161.6,551.9 Q329.9,550.9 498.2,553.4 M161.9,551.6 Q330.4,550.3 498.9,553.4 M495.9,549.6 Q495.2,594.3 494.4,639.1 M494.0,548.0 Q494.9,593.1 495.0,638.1 M495.2,636.9 Q328.8,634.8 162.5,636.7 M494.7,637.1 Q329.4,638.3 164.1,637.0 M166.1,637.8 Q164.9,594.3 164.7,550.7 M164.0,636.8 Q165.8,593.6 165.7,550.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="330.0" y="583.0" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Keep the safe state</text>
+<text x="330.0" y="607.5" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">previous revision stays</text>
+<polygon points="534.0,551.5 865.0,551.2 864.5,638.0 536.5,637.4" fill="#d5f0da"/>
+<path d="M533.4,552.5 Q701.3,553.4 869.1,551.4 M532.4,553.0 Q700.7,549.7 869.0,551.9 M864.9,548.3 Q863.7,592.8 864.6,637.2 M864.5,549.0 Q864.7,592.9 864.6,636.8 M865.0,637.1 Q699.7,633.9 534.3,635.5 M866.8,636.0 Q700.2,638.2 533.6,635.5 M534.4,637.0 Q535.3,594.9 535.2,552.9 M534.8,637.3 Q534.6,594.6 535.1,551.8" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="700.0" y="583.0" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Endpoints acknowledge</text>
+<text x="700.0" y="607.5" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">audit rows written</text>
+<polygon points="903.2,551.5 1236.9,550.9 1235.0,636.7 906.5,635.0" fill="#fde0cf"/>
+<path d="M903.7,552.3 Q1070.3,555.0 1237.0,553.2 M902.9,551.4 Q1069.7,552.2 1236.5,553.3 M1234.8,551.0 Q1234.3,594.0 1235.7,636.9 M1234.4,549.2 Q1234.0,592.7 1234.2,636.2 M1239.1,636.7 Q1070.6,639.3 902.0,636.3 M1239.4,635.6 Q1071.2,637.2 903.0,636.5 M905.3,637.1 Q904.8,593.8 904.1,550.4 M905.2,636.4 Q903.8,594.0 904.4,551.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="1070.0" y="574.6" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Cloud unreachable</text>
+<text x="1070.0" y="599.2" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">permit until the window ends,</text>
+<text x="1070.0" y="615.8" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">then policy_expired</text>
+<path d="M649.1,299.6 Q608.7,336.3 569.1,373.8 M649.3,299.3 Q608.5,336.5 568.1,374.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M573.1,361.1 Q570.8,367.5 568.4,373.8 M573.1,361.7 Q571.0,367.6 568.8,373.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M580.8,369.8 Q574.7,371.6 568.6,373.4 M581.1,369.9 Q574.7,372.0 568.2,374.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="608.9" y="321.6" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400">invalid</text>
+<path d="M751.1,299.3 Q791.3,336.4 831.2,374.0 M751.2,299.6 Q791.3,336.4 831.1,373.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M819.2,370.3 Q825.3,371.9 831.2,373.5 M819.5,369.6 Q825.3,371.4 831.2,373.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M827.1,361.9 Q829.4,368.0 831.8,374.1 M826.6,361.3 Q829.3,367.6 831.9,373.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="791.1" y="321.6" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400">valid</text>
+<path d="M462.6,471.2 Q422.9,508.6 382.5,545.2 M461.7,471.1 Q422.5,509.0 382.5,546.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M387.8,533.0 Q385.1,539.3 382.5,545.7 M387.3,532.9 Q384.9,539.1 382.6,545.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M394.8,541.5 Q388.9,543.2 383.0,545.0 M395.3,541.8 Q388.8,543.5 382.2,545.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M832.9,471.1 Q793.1,508.7 753.0,545.9 M832.1,472.0 Q792.2,508.3 752.8,545.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M757.2,533.1 Q754.7,539.3 752.2,545.6 M757.5,533.7 Q754.9,539.4 752.2,545.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M765.5,542.0 Q759.0,543.6 752.5,545.2 M765.1,542.0 Q758.7,543.8 752.4,545.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M938.1,471.8 Q978.0,508.3 1017.5,545.2 M937.5,471.8 Q976.9,508.7 1016.8,545.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="True" opacity="1.0"/>
+<path d="M1004.7,541.2 Q1010.8,543.3 1016.9,545.4 M1005.3,541.9 Q1011.6,543.5 1017.8,545.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1012.3,533.3 Q1014.9,539.3 1017.5,545.4 M1012.5,533.4 Q1015.0,539.5 1017.5,545.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="977.5" y="493.4" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400">partition</text>
+<text x="40.0" y="684.2" font-size="14" text-anchor="start" dominant-baseline="central" fill="#5f6368" font-weight="400">A revoke during a partition reaches the edge after reconnect: grant_permit → grant_revoked.</text>
+<text x="36.0" y="36.0" font-size="26" text-anchor="start" dominant-baseline="central" fill="#1e1e1e" font-weight="700">Policy lifecycle at one edge</text>
+<text x="36.0" y="66.0" font-size="14.5" text-anchor="start" dominant-baseline="central" fill="#5f6368" font-weight="400">A bad bundle never replaces the active one. A disconnected edge keeps the last good policy until its offline window ends.</text>
+</svg>
