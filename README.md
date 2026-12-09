@@ -29,7 +29,7 @@ A disconnected edge cannot see a cloud revoke of a still-valid policy. The 5-min
 
 ## Run
 
-Requires Go 1.26.4. From this directory:
+Requires Go 1.26.12. From this directory:
 
 ```text
 go test ./... -count=1 -timeout 180s

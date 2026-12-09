@@ -1,6 +1,6 @@
 module github.com/JatinF/zero-trust-cloud-edge-control-plane
 
-go 1.26.4
+go 1.26.12
 
 require (
 	github.com/open-policy-agent/opa v1.22.4

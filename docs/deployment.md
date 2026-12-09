@@ -4,7 +4,7 @@ The authoring workstation does not have Docker or kubectl. Nothing in `deploymen
 
 ## Reproduce the lab
 
-From the repository root, with Go 1.26.4:
+From the repository root, with Go 1.26.12:
 
 ```text
 go test ./... -count=1 -timeout 180s
