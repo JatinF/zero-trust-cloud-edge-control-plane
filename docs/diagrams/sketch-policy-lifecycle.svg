@@ -28,9 +28,9 @@
 <path d="M1017.5,149.6 Q1030.8,149.3 1044.1,149.3 M1017.4,149.2 Q1030.7,149.0 1043.9,148.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M1032.4,154.9 Q1038.0,152.1 1043.6,149.3 M1032.6,154.6 Q1038.3,151.9 1043.9,149.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M1032.1,143.0 Q1038.1,145.9 1044.0,148.8 M1032.0,142.9 Q1037.9,145.9 1043.7,148.8" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M1044.3,180.8 Q948.5,201.2 852.5,220.9 M1043.4,180.7 Q947.6,201.0 851.9,221.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M862.5,213.3 Q857.7,217.1 852.9,220.9 M862.7,213.3 Q857.8,217.3 852.8,221.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M865.3,224.8 Q858.8,223.2 852.4,221.6 M865.2,224.3 Q858.8,222.6 852.4,220.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1069.3,186.7 Q948.5,197.2 827.5,206.6 M1068.4,186.7 Q947.6,196.8 826.9,207.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M838.4,200.4 Q833.1,203.5 827.9,206.7 M838.6,200.4 Q833.2,203.6 827.8,206.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M839.8,212.1 Q833.6,209.7 827.4,207.3 M839.8,211.6 Q833.5,209.1 827.4,206.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <polygon points="348.3,381.6 679.0,379.3 678.3,465.8 351.5,465.1" fill="#fbd5d5"/>
 <path d="M348.4,380.6 Q514.3,379.1 680.2,380.5 M349.9,381.7 Q515.5,383.7 681.1,380.1 M678.9,379.1 Q680.0,422.5 679.9,465.8 M680.0,378.3 Q680.0,421.6 679.5,464.9 M679.7,463.8 Q514.9,462.6 350.1,464.5 M680.5,464.9 Q515.6,465.6 350.7,464.2 M350.5,468.7 Q350.6,424.7 349.0,380.8 M350.3,468.9 Q350.5,424.1 350.7,379.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <text x="515.0" y="402.9" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Reject</text>
@@ -56,11 +56,9 @@
 <path d="M649.1,299.6 Q608.7,336.3 569.1,373.8 M649.3,299.3 Q608.5,336.5 568.1,374.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M573.1,361.1 Q570.8,367.5 568.4,373.8 M573.1,361.7 Q571.0,367.6 568.8,373.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M580.8,369.8 Q574.7,371.6 568.6,373.4 M581.1,369.9 Q574.7,372.0 568.2,374.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<text x="608.9" y="321.6" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400">invalid</text>
 <path d="M751.1,299.3 Q791.3,336.4 831.2,374.0 M751.2,299.6 Q791.3,336.4 831.1,373.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M819.2,370.3 Q825.3,371.9 831.2,373.5 M819.5,369.6 Q825.3,371.4 831.2,373.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M827.1,361.9 Q829.4,368.0 831.8,374.1 M826.6,361.3 Q829.3,367.6 831.9,373.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<text x="791.1" y="321.6" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400">valid</text>
 <path d="M462.6,471.2 Q422.9,508.6 382.5,545.2 M461.7,471.1 Q422.5,509.0 382.5,546.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M387.8,533.0 Q385.1,539.3 382.5,545.7 M387.3,532.9 Q384.9,539.1 382.6,545.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M394.8,541.5 Q388.9,543.2 383.0,545.0 M395.3,541.8 Q388.8,543.5 382.2,545.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
@@ -70,8 +68,10 @@
 <path d="M938.1,471.8 Q978.0,508.3 1017.5,545.2 M937.5,471.8 Q976.9,508.7 1016.8,545.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="True" opacity="1.0"/>
 <path d="M1004.7,541.2 Q1010.8,543.3 1016.9,545.4 M1005.3,541.9 Q1011.6,543.5 1017.8,545.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M1012.3,533.3 Q1014.9,539.3 1017.5,545.4 M1012.5,533.4 Q1015.0,539.5 1017.5,545.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<text x="977.5" y="493.4" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400">partition</text>
 <text x="40.0" y="684.2" font-size="14" text-anchor="start" dominant-baseline="central" fill="#5f6368" font-weight="400">A revoke during a partition reaches the edge after reconnect: grant_permit → grant_revoked.</text>
 <text x="36.0" y="36.0" font-size="26" text-anchor="start" dominant-baseline="central" fill="#1e1e1e" font-weight="700">Policy lifecycle at one edge</text>
 <text x="36.0" y="66.0" font-size="14.5" text-anchor="start" dominant-baseline="central" fill="#5f6368" font-weight="400">A bad bundle never replaces the active one. A disconnected edge keeps the last good policy until its offline window ends.</text>
+<text x="608.9" y="321.6" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400" stroke="#fffdf8" stroke-width="6" stroke-linejoin="round" paint-order="stroke">invalid</text>
+<text x="791.1" y="321.6" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400" stroke="#fffdf8" stroke-width="6" stroke-linejoin="round" paint-order="stroke">valid</text>
+<text x="977.5" y="493.4" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400" stroke="#fffdf8" stroke-width="6" stroke-linejoin="round" paint-order="stroke">partition</text>
 </svg>
